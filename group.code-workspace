@@ -1,0 +1,21 @@
+{
+  "folders": [
+    {
+      "path": "c:\\Users\\DELL\\group\\group"
+    },
+    {
+      "path": "c:\\Users\\DELL\\group\\group2"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.git": true,
+      "**/.svn": true,
+      "**/.hg": true,
+      "**/.jj": true,
+      "**/.DS_Store": true,
+      "**/Thumbs.db": true,
+      ".mule": true
+    }
+  }
+}
